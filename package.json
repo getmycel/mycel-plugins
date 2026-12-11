@@ -1,0 +1,12 @@
+{
+  "name": "mycel-plugins",
+  "version": "0.1.0",
+  "description": "Mycel's plugins (Typst packages with [tool.mycel]), for the web app's plugin catalog.",
+  "license": "MIT OR Apache-2.0",
+  "repository": "github:getmycel/mycel-plugins",
+  "files": ["plugins"],
+  "exports": {
+    "./plugins/*": "./plugins/*",
+    "./package.json": "./package.json"
+  }
+}
